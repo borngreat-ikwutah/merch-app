@@ -113,7 +113,7 @@ const ConsentView = ({ onGoogleSignIn }: ConsentViewProps) => (
       transition={{ duration: 0.35, delay: 0.15 }}
     >
       <p className="text-sm font-medium text-gray-700">
-        MerchWay will receive:
+        AOD Stores will receive:
       </p>
       <ul className="space-y-2">
         <PermissionItem text="Your name and profile picture" delay={0.2} />

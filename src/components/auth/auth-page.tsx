@@ -51,11 +51,11 @@ export const AuthPage = ({ type }: AuthPageProps) => {
           >
             <Image
               src="/favicon.svg"
-              alt="MerchWay Logo"
+              alt="AOD Stores Logo"
               width={30}
               height={30}
             />
-            MERCHWAY
+            AOD STORES
           </Link>
 
           <div className="space-y-2">

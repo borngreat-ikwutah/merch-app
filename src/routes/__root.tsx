@@ -1,4 +1,8 @@
-import { HeadContent, Scripts, createRootRoute } from "@tanstack/react-router";
+import {
+  HeadContent,
+  Scripts,
+  createRootRoute,
+} from "@tanstack/react-router";
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 import { TanStackDevtools } from "@tanstack/react-devtools";
 
@@ -6,8 +10,10 @@ import appCss from "../styles/app.css?url";
 import { seoConfig } from "../seo";
 import { Navbar } from "~/components/shared/navbar";
 import { appConfig } from "~/app.config";
+import { NotFoundComponent } from "~/components/shared/not-found";
 
 export const Route = createRootRoute({
+  notFoundComponent: NotFoundComponent,
   head: () => ({
     meta: [
       {
@@ -18,7 +24,7 @@ export const Route = createRootRoute({
         content: "width=device-width, initial-scale=1",
       },
       {
-        title: "MerchWay",
+        title: "AOD Stores",
       },
     ],
     links: [

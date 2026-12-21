@@ -1,5 +1,5 @@
 export const appConfig = {
-  name: "MerchWay",
+  name: "AOD Stores",
   description:
     "The premier destination for exclusive merchandise and collectibles.",
 

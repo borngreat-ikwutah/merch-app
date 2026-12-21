@@ -9,8 +9,8 @@ const TopNav = () => {
         to="/"
         className="text-2xl font-bold tracking-tight text-black uppercase flex gap-2 items-center"
       >
-        <Image src="/favicon.svg" alt="MerchWay Logo" width={30} height={30} />
-        <h2 className="max-sm:hidden">MERCHWAY</h2>
+        <Image src="/favicon.svg" alt="AOD Stores Logo" width={30} height={30} />
+        <h2 className="max-sm:hidden">AOD STORES</h2>
       </Link>
 
       <div className="hidden items-center gap-8 sm:flex">

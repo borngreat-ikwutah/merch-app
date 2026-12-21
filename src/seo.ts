@@ -8,7 +8,7 @@ export const seoConfig = {
       content: "width=device-width, initial-scale=1",
     },
     {
-      title: "MerchWay",
+      title: "AOD Stores",
     },
     {
       name: "color-scheme",
@@ -17,20 +17,20 @@ export const seoConfig = {
     {
       name: "description",
       content:
-        "MerchWay - The premier destination for exclusive merchandise and collectibles.",
+        "AOD Stores - The premier destination for exclusive merchandise and collectibles.",
     },
     {
       name: "keywords",
       content:
-        "merchandise, collectibles, exclusive merch, limited edition, MerchWay",
+        "merchandise, collectibles, exclusive merch, limited edition, AOD Stores",
     },
     {
       property: "og:title",
-      content: "MerchWay",
+      content: "AOD Stores",
     },
     {
       property: "og:description",
-      content: "Discover exclusive merchandise and collectibles at MerchWay",
+      content: "Discover exclusive merchandise and collectibles at AOD Stores",
     },
     {
       property: "og:type",
@@ -89,8 +89,8 @@ export interface PageMetaOptions {
 // Utility function to create head metadata for individual pages
 export function createPageMeta(options: PageMetaOptions = {}) {
   const {
-    title = "MerchWay",
-    description = "MerchWay - The premier destination for exclusive merchandise and collectibles.",
+    title = "AOD Stores",
+    description = "AOD Stores - The premier destination for exclusive merchandise and collectibles.",
     ogTitle = title,
     ogDescription = description,
     ogImage,

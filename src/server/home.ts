@@ -54,7 +54,7 @@ export const getHeroSlides = createServerFn({ method: "GET" }).handler(
       return {
         id: index,
         url,
-        alt: "MerchWay Collection",
+        alt: "AOD Stores Collection",
         headline: text.headline,
         subheading: text.subheading,
       };

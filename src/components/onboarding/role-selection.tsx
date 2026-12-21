@@ -38,7 +38,7 @@ export const RoleSelection = ({ onSelect }: RoleSelectionProps) => {
     >
       <motion.div variants={FADE_IN_UP} transition={{ duration: 0.4 }}>
         <h2 className="text-2xl font-bold text-gray-900">
-          How will you use MerchWay?
+          How will you use AOD Stores?
         </h2>
         <p className="mt-2 text-gray-500">
           Choose your path — you can always switch later.

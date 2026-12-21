@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SignupRouteImport } from './routes/signup'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as SplatRouteImport } from './routes/$'
 import { Route as OnboardingIndexRouteImport } from './routes/onboarding/index'
 import { Route as publicPublicRouteRouteImport } from './routes/(public)/_public/route'
 import { Route as publicPublicIndexRouteImport } from './routes/(public)/_public/index'
@@ -24,6 +25,11 @@ const SignupRoute = SignupRouteImport.update({
 const LoginRoute = LoginRouteImport.update({
   id: '/login',
   path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SplatRoute = SplatRouteImport.update({
+  id: '/$',
+  path: '/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OnboardingIndexRoute = OnboardingIndexRouteImport.update({
@@ -47,6 +53,7 @@ const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
 } as any)
 
 export interface FileRoutesByFullPath {
+  '/$': typeof SplatRoute
   '/login': typeof LoginRoute
   '/signup': typeof SignupRoute
   '/onboarding': typeof OnboardingIndexRoute
@@ -54,6 +61,7 @@ export interface FileRoutesByFullPath {
   '/': typeof publicPublicIndexRoute
 }
 export interface FileRoutesByTo {
+  '/$': typeof SplatRoute
   '/login': typeof LoginRoute
   '/signup': typeof SignupRoute
   '/onboarding': typeof OnboardingIndexRoute
@@ -62,6 +70,7 @@ export interface FileRoutesByTo {
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
+  '/$': typeof SplatRoute
   '/login': typeof LoginRoute
   '/signup': typeof SignupRoute
   '/(public)/_public': typeof publicPublicRouteRouteWithChildren
@@ -71,11 +80,12 @@ export interface FileRoutesById {
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/login' | '/signup' | '/onboarding' | '/api/auth/$' | '/'
+  fullPaths: '/$' | '/login' | '/signup' | '/onboarding' | '/api/auth/$' | '/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/login' | '/signup' | '/onboarding' | '/api/auth/$' | '/'
+  to: '/$' | '/login' | '/signup' | '/onboarding' | '/api/auth/$' | '/'
   id:
     | '__root__'
+    | '/$'
     | '/login'
     | '/signup'
     | '/(public)/_public'
@@ -85,6 +95,7 @@ export interface FileRouteTypes {
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
+  SplatRoute: typeof SplatRoute
   LoginRoute: typeof LoginRoute
   SignupRoute: typeof SignupRoute
   publicPublicRouteRoute: typeof publicPublicRouteRouteWithChildren
@@ -106,6 +117,13 @@ declare module '@tanstack/react-router' {
       path: '/login'
       fullPath: '/login'
       preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$': {
+      id: '/$'
+      path: '/$'
+      fullPath: '/$'
+      preLoaderRoute: typeof SplatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/onboarding/': {
@@ -151,6 +169,7 @@ const publicPublicRouteRouteWithChildren =
   publicPublicRouteRoute._addFileChildren(publicPublicRouteRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
+  SplatRoute: SplatRoute,
   LoginRoute: LoginRoute,
   SignupRoute: SignupRoute,
   publicPublicRouteRoute: publicPublicRouteRouteWithChildren,

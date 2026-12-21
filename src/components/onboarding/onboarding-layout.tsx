@@ -33,11 +33,11 @@ export const OnboardingLayout = ({
           >
             <Image
               src="/favicon.svg"
-              alt="MerchWay Logo"
+              alt="AOD Stores Logo"
               width={24}
               height={24}
             />
-            MERCHWAY
+            AOD STORES
           </Link>
           <motion.span
             key={stepLabel}

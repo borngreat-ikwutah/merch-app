@@ -41,7 +41,9 @@ function validateEnv() {
       "❌ Invalid Server Environment Variables:",
       parsed.error.format(),
     );
-    throw new Error("Invalid Server Environment Variables");
+    throw new Error(
+      "Invalid Server Environment Variables — missing DATABASE_URL or SESSION_SECRET. Copy .env.example to .env, fill it in, and restart the dev server.",
+    );
   }
 
   return parsed.data;

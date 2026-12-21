@@ -1,4 +1,4 @@
-# MerchWay
+# AOD Stores
 
 The premier destination for exclusive merchandise and collectibles, built with **TanStack Start**, **Tailwind CSS v4**, and **Drizzle ORM** with **PostgreSQL**.
 
@@ -22,7 +22,7 @@ The premier destination for exclusive merchandise and collectibles, built with *
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd merch-way
+cd aod-stores
 
 # Install dependencies
 npm install
@@ -65,7 +65,7 @@ npm run dev
 ## 📁 Project Structure
 
 ```
-merch-way/
+aod-stores/
 ├── src/
 │   ├── db/                    # Database layer
 │   │   ├── schema/           # Database schemas

@@ -35,7 +35,7 @@ const ROLE_CONFIG: Record<
   seller: {
     headline: "Let's set up your merch store",
     subtitle:
-      "Just a few quick steps to personalize your experience and start selling with MerchWay.",
+      "Just a few quick steps to personalize your experience and start selling with AOD Stores.",
     image: "https://images.pexels.com/photos/5632402/pexels-photo-5632402.jpeg",
     stepIcons: [UserCircle, Storefront, Package],
   },
@@ -49,7 +49,7 @@ const ROLE_CONFIG: Record<
 };
 
 const DEFAULT_CONFIG = {
-  headline: "Welcome to MerchWay",
+  headline: "Welcome to AOD Stores",
   subtitle:
     "Your one-stop platform for custom merchandise — whether you're buying or selling.",
   image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg",
@@ -78,7 +78,7 @@ export const OnboardingSidebar = ({
         >
           <Image
             src={imageSrc}
-            alt="MerchWay Onboarding"
+            alt="AOD Stores Onboarding"
             layout="fullWidth"
             className="h-full w-full object-cover"
             fetchPriority="high"
