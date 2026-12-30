@@ -11,7 +11,7 @@ const roles = [
   {
     id: "buyer" as UserRole,
     title: "I'm a Buyer",
-    description: "Browse and purchase custom merchandise from creators.",
+    description: "Browse and purchase housewares for your home.",
     icon: ShoppingBag,
     accent: "from-blue-500/10 to-indigo-500/10",
     border: "group-hover:border-blue-400",
@@ -20,7 +20,7 @@ const roles = [
   {
     id: "seller" as UserRole,
     title: "I'm a Seller",
-    description: "Create, manage, and sell your own branded merch.",
+    description: "Create, manage, and sell your own housewares.",
     icon: Storefront,
     accent: "from-amber-500/10 to-orange-500/10",
     border: "group-hover:border-amber-400",

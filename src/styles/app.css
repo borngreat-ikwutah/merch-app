@@ -200,3 +200,75 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+/* Footer wordmark: animated light sweep, travelling beam, and glow */
+@keyframes footer-sheen {
+  0% {
+    background-position: 220% center;
+  }
+  100% {
+    background-position: -120% center;
+  }
+}
+
+@keyframes footer-beam {
+  0% {
+    transform: translateX(-60%) skewX(-14deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.55;
+  }
+  42% {
+    opacity: 0.55;
+  }
+  55%,
+  100% {
+    transform: translateX(360%) skewX(-14deg);
+    opacity: 0;
+  }
+}
+
+@keyframes footer-glow {
+  from {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.55;
+    transform: scale(1.07);
+  }
+}
+
+.footer-wordmark-sheen {
+  background-image: linear-gradient(
+    105deg,
+    transparent 32%,
+    rgba(0, 0, 0, 0.08) 44%,
+    rgba(202, 138, 4, 0.38) 50%,
+    rgba(255, 255, 255, 0.55) 53%,
+    rgba(0, 0, 0, 0.08) 58%,
+    transparent 70%
+  );
+  background-size: 260% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: footer-sheen 6.5s ease-in-out infinite;
+}
+
+.footer-wordmark-beam {
+  animation: footer-beam 9s ease-in-out infinite;
+}
+
+.footer-wordmark-glow {
+  animation: footer-glow 5s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-wordmark-sheen,
+  .footer-wordmark-beam,
+  .footer-wordmark-glow {
+    animation: none;
+  }
+}

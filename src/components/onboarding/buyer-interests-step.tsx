@@ -39,11 +39,10 @@ export const BuyerInterestsStep = ({
       animate="animate"
     >
       <motion.div variants={STAGGER_ITEM}>
-        <h2 className="text-2xl font-bold text-gray-900">
-          What are you into?
-        </h2>
+        <h2 className="text-2xl font-bold text-gray-900">What are you into?</h2>
         <p className="mt-2 text-gray-500">
-          Pick your interests so we can show you the best merch.
+          Pick your interests so we can show you the best housewares for your
+          home.
         </p>
       </motion.div>
 
@@ -78,7 +77,11 @@ export const BuyerInterestsStep = ({
 
       <motion.div className="space-y-3" variants={STAGGER_ITEM}>
         <Label className="flex items-center gap-2">
-          <CurrencyDollar size={16} weight="duotone" className="text-gray-500" />
+          <CurrencyDollar
+            size={16}
+            weight="duotone"
+            className="text-gray-500"
+          />
           Typical Budget *
         </Label>
         <div className="space-y-2">

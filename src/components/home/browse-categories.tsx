@@ -12,45 +12,45 @@ interface Category {
 
 const categories: Category[] = [
   {
-    name: "T-Shirt",
-    href: "/categories/t-shirts",
+    name: "Kitchen & Dining",
+    href: "/categories/kitchen-dining",
     image:
-      "https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/19227245/pexels-photo-19227245.jpeg?auto=compress&cs=tinysrgb&w=800",
     className: "md:col-span-1 md:row-span-2",
   },
   {
-    name: "Accessories",
-    href: "/categories/accessories",
+    name: "Furniture",
+    href: "/categories/furniture",
     image:
-      "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/36363112/pexels-photo-36363112.jpeg?auto=compress&cs=tinysrgb&w=800",
     className: "md:col-span-1 md:row-span-1",
   },
   {
-    name: "Grails",
-    href: "/categories/grails",
+    name: "Bedding & Bath",
+    href: "/categories/bedding-bath",
     image:
-      "https://images.pexels.com/photos/1762578/pexels-photo-1762578.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/6301172/pexels-photo-6301172.jpeg?auto=compress&cs=tinysrgb&w=800",
     className: "md:col-span-1 md:row-span-1",
   },
   {
-    name: "Bottoms",
-    href: "/categories/bottoms",
+    name: "Decor & Lighting",
+    href: "/categories/decor-lighting",
     image:
-      "https://images.pexels.com/photos/1082529/pexels-photo-1082529.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/10821421/pexels-photo-10821421.jpeg?auto=compress&cs=tinysrgb&w=800",
     className: "md:col-span-1 md:row-span-1",
   },
   {
-    name: "Outer wear",
-    href: "/categories/outerwear",
+    name: "Storage & Organization",
+    href: "/categories/storage-organization",
     image:
-      "https://images.pexels.com/photos/16170/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/8031884/pexels-photo-8031884.jpeg?auto=compress&cs=tinysrgb&w=800",
     className: "md:col-span-1 md:row-span-2",
   },
   {
-    name: "Shoes",
-    href: "/categories/shoes",
+    name: "Appliances",
+    href: "/categories/appliances",
     image:
-      "https://images.pexels.com/photos/1478442/pexels-photo-1478442.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/5008410/pexels-photo-5008410.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
     className: "md:col-span-2 md:row-span-1",
   },
 ];

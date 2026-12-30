@@ -27,11 +27,11 @@ export const AuthPage = ({ type }: AuthPageProps) => {
 
   return (
     <div className="flex min-h-screen w-full bg-white">
-      {/* Left Side - Merch Image */}
+      {/* Left Side - Housewares Image */}
       <div className="relative hidden w-full bg-gray-100 lg:block lg:w-2/3 xl:w-3/4">
         <Image
-          src="https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg"
-          alt="Merchandise Rack"
+          src="https://images.pexels.com/photos/19227245/pexels-photo-19227245.jpeg"
+          alt="Modern kitchen interior"
           layout="fullWidth"
           className="h-full w-full object-cover"
           fetchPriority="high"

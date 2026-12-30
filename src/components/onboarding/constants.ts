@@ -1,35 +1,37 @@
 // Shared product categories
 export const PRODUCT_CATEGORIES = [
-  "T-Shirts",
-  "Hoodies",
-  "Caps & Hats",
-  "Mugs",
-  "Phone Cases",
-  "Bags",
-  "Stickers",
-  "Posters",
+  "Kitchen & Dining",
+  "Cookware & Bakeware",
+  "Appliances",
+  "Furniture",
+  "Bedding",
+  "Bath",
+  "Home Decor",
+  "Lighting",
+  "Storage & Organization",
+  "Cleaning & Household",
   "Other",
 ] as const;
 
 // Buyer-specific interest categories
 export const BUYER_INTERESTS = [
-  "Streetwear",
+  "Kitchen & Dining",
+  "Living Room",
+  "Bedroom",
+  "Bathroom",
   "Minimalist",
-  "Pop Culture",
-  "Sports",
-  "Gaming",
-  "Music",
-  "Art & Design",
-  "Nature",
-  "Tech",
-  "Anime",
+  "Modern",
+  "Rustic",
+  "Scandinavian",
   "Vintage",
-  "Custom Gifts",
+  "Small Spaces",
+  "Eco-Friendly",
+  "Luxury",
 ] as const;
 
 // Seller business types
 export const BUSINESS_TYPES = [
-  "Individual Creator",
+  "Individual Seller",
   "Small Business",
   "E-commerce Store",
   "Brand / Agency",

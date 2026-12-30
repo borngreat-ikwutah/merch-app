@@ -9,7 +9,12 @@ const TopNav = () => {
         to="/"
         className="text-2xl font-bold tracking-tight text-black uppercase flex gap-2 items-center"
       >
-        <Image src="/favicon.svg" alt="AOD Stores Logo" width={30} height={30} />
+        <Image
+          src="/favicon.svg"
+          alt="AOD Stores Logo"
+          width={30}
+          height={30}
+        />
         <h2 className="max-sm:hidden">AOD STORES</h2>
       </Link>
 
@@ -51,25 +56,25 @@ const BottomNav = () => {
           to="/"
           className="whitespace-nowrap text-base font-medium text-secondary-700 hover:text-black"
         >
-          Men&apos;s wear
+          Kitchen &amp; Dining
         </Link>
         <Link
           to="/"
           className="whitespace-nowrap text-base font-medium text-secondary-700 hover:text-black"
         >
-          Women&apos;s wear
+          Furniture
         </Link>
         <Link
           to="/"
           className="whitespace-nowrap text-base font-medium text-secondary-700 hover:text-black"
         >
-          Collections
+          Bedding &amp; Bath
         </Link>
         <Link
           to="/"
           className="whitespace-nowrap text-base font-medium text-secondary-700 hover:text-black"
         >
-          Trending
+          Decor &amp; Lighting
         </Link>
       </nav>
 

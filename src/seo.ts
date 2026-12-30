@@ -1,3 +1,8 @@
+// Absolute base URL used for canonical/OG URLs (must be absolute for scrapers).
+// Update this once the production domain is known.
+export const siteUrl = "https://aodstores.com";
+export const ogImageUrl = `${siteUrl}/og-image.jpg`;
+
 export const seoConfig = {
   meta: [
     {
@@ -17,12 +22,12 @@ export const seoConfig = {
     {
       name: "description",
       content:
-        "AOD Stores - The premier destination for exclusive merchandise and collectibles.",
+        "AOD Stores - The premier destination for quality housewares and home essentials.",
     },
     {
       name: "keywords",
       content:
-        "merchandise, collectibles, exclusive merch, limited edition, AOD Stores",
+        "housewares, home goods, kitchen & dining, furniture, bedding, home decor, AOD Stores",
     },
     {
       property: "og:title",
@@ -30,25 +35,57 @@ export const seoConfig = {
     },
     {
       property: "og:description",
-      content: "Discover exclusive merchandise and collectibles at AOD Stores",
+      content: "Discover quality housewares and home essentials at AOD Stores",
     },
     {
       property: "og:type",
       content: "website",
     },
     {
+      property: "og:site_name",
+      content: "AOD Stores",
+    },
+    {
+      property: "og:url",
+      content: siteUrl,
+    },
+    {
+      property: "og:image",
+      content: ogImageUrl,
+    },
+    {
+      property: "og:image:width",
+      content: "1200",
+    },
+    {
+      property: "og:image:height",
+      content: "630",
+    },
+    {
+      property: "og:image:alt",
+      content: "AOD Stores — quality housewares for every room",
+    },
+    {
       name: "twitter:card",
       content: "summary_large_image",
     },
+    {
+      name: "twitter:title",
+      content: "AOD Stores",
+    },
+    {
+      name: "twitter:description",
+      content: "Discover quality housewares and home essentials at AOD Stores",
+    },
+    {
+      name: "twitter:image",
+      content: ogImageUrl,
+    },
   ],
 
+  // Only /favicon.svg exists in public/ today; add PNG/ICO/apple-touch
+  // variants here once those assets are generated (dead links hurt SEO).
   faviconLinks: [
-    {
-      rel: "icon",
-      type: "image/png",
-      href: "/favicon-96x96.png",
-      sizes: "96x96",
-    },
     {
       rel: "icon",
       type: "image/svg+xml",
@@ -56,16 +93,7 @@ export const seoConfig = {
     },
     {
       rel: "shortcut icon",
-      href: "/favicon.ico",
-    },
-    {
-      rel: "apple-touch-icon",
-      sizes: "180x180",
-      href: "/apple-touch-icon.png",
-    },
-    {
-      rel: "manifest",
-      href: "/site.webmanifest",
+      href: "/favicon.svg",
     },
   ],
 };
@@ -90,11 +118,11 @@ export interface PageMetaOptions {
 export function createPageMeta(options: PageMetaOptions = {}) {
   const {
     title = "AOD Stores",
-    description = "AOD Stores - The premier destination for exclusive merchandise and collectibles.",
+    description = "AOD Stores - The premier destination for quality housewares and home essentials.",
     ogTitle = title,
     ogDescription = description,
-    ogImage,
-    ogUrl,
+    ogImage = ogImageUrl,
+    ogUrl = siteUrl,
     keywords,
     canonical,
     twitterCard = "summary_large_image",
@@ -157,6 +185,18 @@ export function createPageMeta(options: PageMetaOptions = {}) {
               property: "og:image",
               content: ogImage,
             },
+            {
+              property: "og:image:width",
+              content: "1200",
+            },
+            {
+              property: "og:image:height",
+              content: "630",
+            },
+            {
+              property: "og:image:alt",
+              content: "AOD Stores — quality housewares for every room",
+            },
           ]
         : []),
       ...(ogUrl
@@ -171,6 +211,22 @@ export function createPageMeta(options: PageMetaOptions = {}) {
         name: "twitter:card",
         content: twitterCard,
       },
+      {
+        name: "twitter:title",
+        content: ogTitle,
+      },
+      {
+        name: "twitter:description",
+        content: ogDescription,
+      },
+      ...(ogImage
+        ? [
+            {
+              name: "twitter:image",
+              content: ogImage,
+            },
+          ]
+        : []),
       ...(twitterSite
         ? [
             {
