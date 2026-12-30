@@ -9,7 +9,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 3,
@@ -25,7 +25,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 4,
@@ -33,7 +33,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 5,
@@ -41,7 +41,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 6,
@@ -49,7 +49,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 7,
@@ -57,7 +57,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 8,
@@ -65,7 +65,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
   {
     id: 9,
@@ -73,7 +73,7 @@ const products = [
     price: 200.0,
     oldPrice: 250.0,
     image:
-      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "https://images.pexels.com/photos/28171621/pexels-photo-28171621.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
 ];
 

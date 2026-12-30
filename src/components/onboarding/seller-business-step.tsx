@@ -37,7 +37,7 @@ export const SellerBusinessStep = ({
           About your business
         </h2>
         <p className="mt-2 text-gray-500">
-          Help us understand your merch needs better.
+          Help us understand your housewares business better.
         </p>
       </motion.div>
 

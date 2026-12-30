@@ -33,17 +33,18 @@ const ROLE_CONFIG: Record<
   }
 > = {
   seller: {
-    headline: "Let's set up your merch store",
+    headline: "Let's set up your housewares store",
     subtitle:
       "Just a few quick steps to personalize your experience and start selling with AOD Stores.",
-    image: "https://images.pexels.com/photos/5632402/pexels-photo-5632402.jpeg",
+    image: "https://images.pexels.com/photos/8031884/pexels-photo-8031884.jpeg",
     stepIcons: [UserCircle, Storefront, Package],
   },
   buyer: {
-    headline: "Find merch you'll love",
+    headline: "Find housewares you'll love",
     subtitle:
-      "Tell us what you're into and we'll curate the best merchandise just for you.",
-    image: "https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg",
+      "Tell us what you're into and we'll curate the best home goods just for you.",
+    image:
+      "https://images.pexels.com/photos/36363112/pexels-photo-36363112.jpeg",
     stepIcons: [UserCircle, Heart],
   },
 };
@@ -51,8 +52,8 @@ const ROLE_CONFIG: Record<
 const DEFAULT_CONFIG = {
   headline: "Welcome to AOD Stores",
   subtitle:
-    "Your one-stop platform for custom merchandise — whether you're buying or selling.",
-  image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg",
+    "Your one-stop platform for housewares — whether you're buying or selling.",
+  image: "https://images.pexels.com/photos/19227245/pexels-photo-19227245.jpeg",
 };
 
 export const OnboardingSidebar = ({

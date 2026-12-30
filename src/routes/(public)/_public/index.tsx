@@ -1,12 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { createServerFn } from "@tanstack/react-start";
-import { getHeroSlides } from "~/server/home";
+import { getHeroSlides } from "~/lib/hero-slides";
 import { Hero } from "~/components/home/hero";
 import { Navbar } from "~/components/shared/navbar";
-import { TopArtistPicks } from "~/components/home/top-artist-picks";
+import { TopSellerPicks } from "~/components/home/top-seller-picks";
 import { NewArrivals } from "~/components/home/new-arrivals";
 import { BrowseCategories } from "~/components/home/browse-categories";
-import { Newsletter } from "~/components/home/newsletter";
+import { Worldwide } from "~/components/home/worldwide";
 import { Footer } from "~/components/home/footer";
 
 export const Route = createFileRoute("/(public)/_public/")({
@@ -20,11 +19,11 @@ function Home() {
     <>
       <Hero slides={slides} />
       <div className="flex flex-col w-full p-6 pb-12 sm:p-[60px] sm:pb-24 space-y-5">
-        <TopArtistPicks />
+        <TopSellerPicks />
         <NewArrivals />
         <BrowseCategories />
       </div>
-      <Newsletter />
+      <Worldwide />
       <Footer />
     </>
   );
