@@ -14,7 +14,8 @@ const config = defineConfig({
   },
   plugins: [
     devtools(),
-    nitro(),
+    // Build for Cloudflare Workers by default; see wrangler.jsonc.
+    nitro({ preset: "cloudflare-module" }),
     // this is the plugin that enables path aliases
     viteTsConfigPaths({
       projects: ["./tsconfig.json"],

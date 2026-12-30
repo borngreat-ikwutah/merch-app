@@ -115,3 +115,9 @@ Thumbs.db
 
 # Drizzle
 drizzle/
+
+# Cloudflare Wrangler
+.wrangler/
+.output/
+.dev.vars
+.dev.vars.*

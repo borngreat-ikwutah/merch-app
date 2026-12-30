@@ -79,18 +79,39 @@ Open http://localhost:5173 (Vite is configured on port 5173 in `vite.config.ts`)
 
 ## Available scripts
 
-| Script                                    | Description                                 |
-| ----------------------------------------- | ------------------------------------------- |
-| `bun run dev`                             | Start the development server (port 5173)    |
-| `bun run build`                           | Build for production                        |
-| `bun run serve`                           | Preview the production build                |
-| `bun run test`                            | Run tests with Vitest                       |
-| `bun run db:generate`                     | Generate Drizzle migrations from the schema |
-| `bun run db:migrate`                      | Apply migrations                            |
-| `bun run db:push`                         | Push the schema directly to the database    |
-| `bun run db:studio`                       | Open Drizzle Studio                         |
-| `bun run lint` / `bun run lint:fix`       | Run ESLint (optionally auto-fix)            |
-| `bun run format` / `bun run format:check` | Format / check formatting with Prettier     |
+| Script                                    | Description                                                          |
+| ----------------------------------------- | -------------------------------------------------------------------- |
+| `bun run dev`                             | Start the development server (port 5173)                             |
+| `bun run build`                           | Build for production                                                 |
+| `bun run serve`                           | Preview the production build                                         |
+| `bun run deploy`                          | Build and deploy to Cloudflare Workers (Wrangler)                    |
+| `bun run preview:cf`                      | Build and preview locally on the Cloudflare runtime (`wrangler dev`) |
+| `bun run test`                            | Run tests with Vitest                                                |
+| `bun run db:generate`                     | Generate Drizzle migrations from the schema                          |
+| `bun run db:migrate`                      | Apply migrations                                                     |
+| `bun run db:push`                         | Push the schema directly to the database                             |
+| `bun run db:studio`                       | Open Drizzle Studio                                                  |
+| `bun run lint` / `bun run lint:fix`       | Run ESLint (optionally auto-fix)                                     |
+| `bun run format` / `bun run format:check` | Format / check formatting with Prettier                              |
+
+## Deploying to Cloudflare Workers
+
+The app builds with Nitro's `cloudflare-module` preset (see `vite.config.ts`) and deploys via Wrangler (`wrangler.jsonc`, Worker name `aod-stores`, static assets from `.output/public`).
+
+```bash
+# 1. Log in to Cloudflare (one-time, opens your browser)
+bunx wrangler login
+
+# 2. Set secrets (values are prompted, never committed)
+bunx wrangler secret put DATABASE_URL
+bunx wrangler secret put SESSION_SECRET
+bunx wrangler secret put BETTER_AUTH_URL   # e.g. https://aod-stores.<subdomain>.workers.dev
+
+# 3. Build and deploy
+bun run deploy
+```
+
+`DATABASE_URL` must be reachable from Cloudflare Workers — use a hosted Postgres connection string (e.g. a Neon pooled endpoint), not the local Podman container. For local Cloudflare-runtime preview, copy secrets into a gitignored `.dev.vars` file and run `bun run preview:cf`.
 
 ## Project structure
 

@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aod-stores",
+  // Nitro `cloudflare-module` preset output (see vite.config.ts):
+  // worker entrypoint + static assets produced by `bun run build`.
+  "main": ".output/server/index.mjs",
+  "compatibility_date": "2025-07-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".output/public",
+    "binding": "ASSETS",
+  },
+  "vars": {
+    "NODE_ENV": "production",
+  },
+  // Secrets (do not commit values here):
+  //   bunx wrangler secret put DATABASE_URL
+  //   bunx wrangler secret put SESSION_SECRET
+  //   bunx wrangler secret put BETTER_AUTH_URL
+}
